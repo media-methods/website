@@ -10,13 +10,18 @@ listing:
   type: grid
   fields: [image, title, subtitle, description]
   grid-item-align: left
-  grid-columns: 1
+  grid-columns: 2
   image-height: 325px
   contents:
     - path: https://media-methods.github.io/programming-with-r/
       image: /files/images/symbols/coding.webp
       title: "Digital Methods I - Programming with R for Social Scientists"
       description: "This undergraduate course provides an introduction into empirical social science research with R."
+      
+    - path: https://media-methods.github.io/text-as-data/
+      image: /files/images/symbols/code.webp
+      title: "Text-as-Data"
+      description: "This workshop provides an introduction into automated text analysis with R."
 
 - id: open-courses
   sort: "date desc"
@@ -30,16 +35,16 @@ listing:
       image: /files/images/symbols/social-media.webp
       title: "Data Donation Studies for Collecting Digital Trace Data"
       description: "This workshop provides an introduction into collecting digital trace data using data donations."
-
-    - path: https://media-methods.github.io/text-as-data/
-      image: /files/images/symbols/code.webp
-      title: "Text-as-Data"
-      description: "This workshop provides an introduction into automated text analysis with R."
       
     - path: https://valeriehase-studying-online-news-css.share.connect.posit.cloud/
       image: /files/images/symbols/coding1.webp
       title: "Web scraping with R"
       description: "This undergraduate course provides an introduction into R and web scraping."
+      
+    - path: https://media-methods.github.io/quanti-methods-R/
+      image: /files/images/symbols/Quantitative_plot.png
+      title: "Quantitative Methods with R"
+      description: "This workshop provides an introduction of using R for empirical social science research."
 ---
 
 ## BA courses
